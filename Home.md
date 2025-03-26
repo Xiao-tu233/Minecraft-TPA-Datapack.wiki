@@ -6,7 +6,7 @@ TPA数据包是一个Minecraft数据包，允许玩家在没有OP权限的情况
 文中所有的服务端设置均通过/function tpa:options指令更改 所以这些更改需要OP权限
 文中所有内容均以最新版本为准 请及时更新最新版
 # 目录
-0. 安装、更新、下载和版本区分
+0. [安装、更新、下载和版本区分](https://github.com/Xiao-tu233/Minecraft-TPA-Datapack/wiki/%E5%AE%89%E8%A3%85%E3%80%81%E6%9B%B4%E6%96%B0%E3%80%81%E4%B8%8B%E8%BD%BD%E5%92%8C%E7%89%88%E6%9C%AC%E5%8C%BA%E5%88%86)
 1. 基础功能
 2. ID管理
 3. 搜索ID
