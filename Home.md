@@ -1,6 +1,9 @@
 Here's an apologize that there's only Chinese version for the wiki, please use a translator app if need. Sorry for the inconvenience I caused for you.
 # 简介
-TPA数据包是一个Minecraft数据包，允许玩家在没有OP权限的情况下相互传送. 与其他具有这些功能的mods/插件相比，这个数据包支持许多不同的语言，并且可以简单的通过/function tpa:options来调整设置，几乎所有功能都可以禁用. 我们也愿意听取用户提供的每一条建议，希望您喜欢这个数据包。
+TPA数据包是一个Minecraft数据包，允许玩家在没有OP权限的情况下相互传送. 与其他具有这些功能的mods/插件相比，这个数据包支持许多不同的语言，并且可以轻松地调整设置，几乎所有功能都可以禁用. 我们也愿意听取用户提供的每一条建议，希望您喜欢这个数据包。
+# 阅读注意事项
+每个页面前都会标注其支持的版本 请注意区别 
+文中所有的服务端设置均通过/function tpa:options指令更改 所以这些更改需要OP权限
 # 目录
 0. 安装、更新和下载
 1. 基础功能
