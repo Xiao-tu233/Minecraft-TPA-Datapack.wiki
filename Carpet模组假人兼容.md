@@ -6,6 +6,6 @@
 拥有fake_player标签的玩家不会出现在TPA菜单中
 
 如果遇到__tpa__假人未退出 请手动执行一下指令
-    /tag @a remove __tpa__
-    /tag __tpa__ add __tpa__
+'/tag @a remove __tpa__
+/tag __tpa__ add __tpa__'
 这个假人的ID也不一定叫__tpa__ 具体看服务器设置的地毯端假人前缀和后缀
